@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
+  <title id="title">Vicente Sampson</title>
+  <desc id="description">Técnico Analista Programador. Desarrollo web, frontend y QA. Banner de terminal rojo y negro con un cursor y una barra animados en un ciclo de seis segundos.</desc>
+  <defs>
+    <clipPath id="bar-area">
+      <rect x="390" y="300" width="720" height="12"/>
+    </clipPath>
+  </defs>
+  <rect width="1200" height="360" fill="#0a0a0f"/>
+  <rect x="30" y="24" width="1140" height="312" rx="12" fill="#101015" stroke="#4b2631" stroke-width="2"/>
+  <path d="M31 73H1168" stroke="#39222a"/>
+  <circle cx="61" cy="49" r="5" fill="#e73150"/>
+  <circle cx="83" cy="49" r="5" fill="#8f2037"/>
+  <circle cx="105" cy="49" r="5" fill="#471b28"/>
+  <g font-family="Consolas, 'Liberation Mono', monospace">
+    <text x="142" y="56" font-size="20" fill="#b2a5ac">ElVichicho / perfil</text>
+    <text x="64" y="158" font-size="60" font-weight="700" fill="#f4edef">&gt; Vicente Sampson</text>
+    <text x="69" y="217" font-size="28" fill="#ed4c68">Técnico Analista Programador</text>
+    <text x="69" y="265" font-size="25" fill="#bcb3ba">Desarrollo web · Frontend · QA</text>
+  </g>
+  <rect x="69" y="290" width="16" height="23" fill="#ef294e">
+    <animate attributeName="opacity" values="1;0.25;1" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <path d="M390 306H1110" stroke="#2b1922" stroke-width="2"/>
+  <g clip-path="url(#bar-area)">
+    <rect x="140" y="305" width="250" height="2" rx="1" fill="#d63654">
+      <animate attributeName="x" values="140;1110;1110" keyTimes="0;0.9;1" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.12;0.76;0.9;1" dur="6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
