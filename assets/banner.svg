@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
   <title id="title">Vicente Sampson</title>
-  <desc id="description">Técnico Analista Programador. Desarrollo web, frontend y QA. Banner de terminal rojo y negro con un cursor y una barra animados en un ciclo de seis segundos.</desc>
+  <desc id="description">Técnico Analista Programador. Desarrollo web, frontend y QA. Banner de terminal rojo y negro con el logo VS, un cursor y una barra animados en un ciclo de seis segundos.</desc>
   <defs>
     <clipPath id="bar-area">
       <rect x="390" y="300" width="720" height="12"/>
@@ -17,6 +17,12 @@
     <text x="64" y="158" font-size="60" font-weight="700" fill="#f4edef">&gt; Vicente Sampson</text>
     <text x="69" y="217" font-size="28" fill="#ed4c68">Técnico Analista Programador</text>
     <text x="69" y="265" font-size="25" fill="#bcb3ba">Desarrollo web · Frontend · QA</text>
+  </g>
+  <clipPath id="vs-top"><path d="M0 0H200V71H0Z"/></clipPath>
+  <clipPath id="vs-bottom"><path d="M0 76H200V130H0Z"/></clipPath>
+  <g transform="translate(870 68) scale(1.85) translate(11 0) skewX(-14)">
+    <path clip-path="url(#vs-top)" fill="#f4edef" d="M10 32H27L37 74 47 32H64L46 96H28ZM76 32H112V47H82V56H104L112 64V88L104 96H64V81H96V71H74L66 63V42Z"/>
+    <path clip-path="url(#vs-bottom)" fill="#b3243d" d="M10 32H27L37 74 47 32H64L46 96H28ZM76 32H112V47H82V56H104L112 64V88L104 96H64V81H96V71H74L66 63V42Z"/>
   </g>
   <rect x="69" y="290" width="16" height="23" fill="#ef294e">
     <animate attributeName="opacity" values="1;0.25;1" dur="3s" repeatCount="indefinite"/>
