@@ -1,5 +1,5 @@
 <p><img src="assets/banner.svg" alt="Vicente Sampson — Desarrollo web, frontend y QA" width="100%"></p>
-<p align="center">Técnico Analista Programador y estudiante de Ingeniería en Informática, próximo a egresar. Desarrollo aplicaciones web y sigo formándome en frontend y aseguramiento de la calidad (QA).</p>
+<p align="center">Técnico Analista Programador titulado y egresado de Ingeniería en Informática. Haré mi práctica profesional a comienzos de 2027. Desarrollo aplicaciones web y sigo formándome en frontend y aseguramiento de la calidad (QA).</p>
 <p align="center"><a href="https://portafolio.vsampson.workers.dev/"><img src="assets/cv.svg" alt="Portafolio y CV" ></a> <a href="mailto:vichosampson@gmail.com"><img src="assets/contacto.svg" alt="Contacto por correo" ></a></p>
 <h2>Proyectos</h2>
 <table><tr>
